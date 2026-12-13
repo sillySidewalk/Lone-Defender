@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -30,7 +31,7 @@ public class player_end_turn : state
 
     public override void loc_click(Location loc)
     {
-        Debug.LogError("player_end_turn should not be clicked");
+        //Debug.LogError("player_end_turn should not be clicked");
     }
 
     public override void start_state()

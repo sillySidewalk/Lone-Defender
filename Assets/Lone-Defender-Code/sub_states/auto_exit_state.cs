@@ -29,6 +29,7 @@ public abstract class auto_exit_state : state
     // Some states will need to determine at run time what their next state will be
     protected virtual void determin_auto_next_state()
     {
+
         string next = direct_man.get_next();
         auto_next_state = next;
     }
