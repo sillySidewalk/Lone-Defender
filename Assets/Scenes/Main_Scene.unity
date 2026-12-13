@@ -1174,6 +1174,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2539054705022045536, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
+      propertyPath: m_Size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2539054705022045536, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
+      propertyPath: m_Value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2572318360861678235, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -2638,6 +2646,10 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6950510357962411225, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7140734544652799687, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -2693,6 +2705,22 @@ PrefabInstance:
     - target: {fileID: 7465537770533921073, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
       propertyPath: m_RootOrder
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7509645972148499238, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7509645972148499238, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7509645972148499238, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7509645972148499238, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7531196763449324536, guid: 44d1397cfb4d72341a21ffb015e8b571, type: 3}
       propertyPath: man

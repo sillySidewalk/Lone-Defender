@@ -199,7 +199,7 @@ GameObject:
   - component: {fileID: 4306838734804291554}
   - component: {fileID: 434396404670745539}
   m_Layer: 5
-  m_Name: Sub_state_button
+  m_Name: state_button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -225,7 +225,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 304.2, y: 148.51297}
-  m_SizeDelta: {x: 61.3, y: 40.9}
+  m_SizeDelta: {x: 112, y: 55}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5688393516915728658
 CanvasRenderer:
