@@ -12,7 +12,7 @@ public class player_start_state : auto_exit_state
 
     public override void init()
     {
-        
+        base.init();
     }
 
     public override void loc_click(Location loc)

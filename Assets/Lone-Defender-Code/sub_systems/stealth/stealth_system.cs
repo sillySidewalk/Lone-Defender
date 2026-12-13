@@ -39,7 +39,7 @@ public class stealth_system : MonoBehaviour
     }
 
 
-    protected void update_stealth(int value)
+    public void update_stealth(int value)
     {
         current_stealth += value;
 
@@ -62,5 +62,12 @@ public class stealth_system : MonoBehaviour
     public int atk_reduce_val()
     {
         return current_stealth * sth_atk_reduct;
+    }
+
+    public void fill_stealth_points()
+    {
+        current_stealth = max_stealth;
+
+        update_ui();
     }
 }

@@ -14,8 +14,6 @@ public abstract class auto_exit_state : state
     [SerializeField] protected string auto_next_state = null;
 
 
-
-    
     public override void start_state()
     {
         determin_auto_next_state();
@@ -23,7 +21,6 @@ public abstract class auto_exit_state : state
         state_work();
 
         man.request_change_state(auto_next_state);
-        
     }
 
     // What actually happens in the enemy_state

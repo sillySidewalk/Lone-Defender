@@ -30,11 +30,15 @@ public class player_turn : game_state
         {
             return "player_choose";
         }
-        else if(current_state == "player_choose")
+        else if(current_state == "player_hide")
+        {
+            return "player_choose";
+        }
+        else if (current_state == "player_choose")
         {
             return "LD_event_state";
         }
-        else if(current_state == "LD_event_state")
+        else if (current_state == "LD_event_state")
         {
             return "player_end_turn";
         }
