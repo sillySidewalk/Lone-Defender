@@ -4,11 +4,11 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class player_healing : auto_exit_sub_state
+public class player_healing : auto_exit_state
 {
     public override string called_next_state => null;
 
-    public override string sub_state_name => nameof(player_healing);
+    public override string state_name => nameof(player_healing);
 
     public override bool loc_click_sub => false;
 
@@ -25,7 +25,7 @@ public class player_healing : auto_exit_sub_state
     {
         base.init();
 
-        man.sub_states[nameof(player_end_turn)].on_end_sstate += end_turn_healing;
+        man.states[nameof(player_end_turn)].on_end_state += end_turn_healing;
     }
 
     public override void end_state()
@@ -38,7 +38,7 @@ public class player_healing : auto_exit_sub_state
         
     }
 
-    protected override void sub_state_work()
+    protected override void state_work()
     {
         ap_process(2);
     }
